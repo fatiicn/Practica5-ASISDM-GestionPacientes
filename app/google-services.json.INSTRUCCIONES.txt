@@ -1,0 +1,3 @@
+Para compilar, crea tu propio proyecto en Firebase y descarga google-services.json.
+Colócalo directamente en app/google-services.json. No uses el del profesor.
+Consulta README.md para los pasos y las reglas de seguridad de demostración.

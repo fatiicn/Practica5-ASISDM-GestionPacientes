@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fitsSystemWindows="true" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Gestión de pacientes" android:textStyle="bold" android:textSize="26sp" android:textColor="@color/azul_principal" android:layout_marginBottom="14dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Práctica 5 · Firebase Realtime Database · Solo pacientes ficticios" android:textSize="15sp" android:layout_marginBottom="16dp" />
+        <TextView android:id="@+id/tvEstado" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Preparando conexión..." android:textSize="18sp" android:layout_marginBottom="14dp" />
+        <Button android:id="@+id/btnGenerar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Crear paciente aleatorio (original)" android:layout_marginBottom="10dp" />
+        <EditText android:id="@+id/campoId" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Identificador ficticio, ej. Nuhsa12345" android:inputType="textNoSuggestions" android:minHeight="48dp" android:layout_marginBottom="12dp" />
+        <Button android:id="@+id/btnBuscar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Buscar paciente (original)" android:layout_marginBottom="10dp" />
+        <Button android:id="@+id/btnNuevo" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Registrar paciente manualmente · NUEVO" android:layout_marginBottom="10dp" />
+        <Button android:id="@+id/btnLista" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Consultar lista de pacientes · NUEVO" android:layout_marginBottom="10dp" />
+    </LinearLayout>
+</ScrollView>

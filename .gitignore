@@ -1,0 +1,13 @@
+*.iml
+.gradle/
+.idea/
+/build/
+/app/build/
+/local.properties
+local.properties
+/captures/
+*.apk
+*.aab
+.DS_Store
+# Configuración vinculada a un proyecto Firebase; se descarga de la consola propia
+**/google-services.json

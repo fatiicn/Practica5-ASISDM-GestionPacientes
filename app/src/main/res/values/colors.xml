@@ -1,0 +1,6 @@
+<resources>
+    <color name="azul_principal">#183B62</color>
+    <color name="azul_secundario">#2B718F</color>
+    <color name="blanco">#FFFFFFFF</color>
+    <color name="negro">#FF111827</color>
+</resources>

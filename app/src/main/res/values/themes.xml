@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.ConexionRealTimeDatabase" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/azul_principal</item>
+        <item name="colorPrimaryVariant">@color/azul_principal</item>
+        <item name="colorOnPrimary">@color/blanco</item>
+        <item name="colorSecondary">@color/azul_secundario</item>
+        <item name="colorOnSecondary">@color/blanco</item>
+        <item name="android:statusBarColor">@color/azul_principal</item>
+        <item name="android:navigationBarColor">@color/negro</item>
+    </style>
+</resources>
